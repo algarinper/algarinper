@@ -1,8 +1,7 @@
 # 👋 Hi, I'm Antonio Algarín Pérez
 
 🎓 **PhD in Electronic Technology** at the University of Seville  
-🎓 **MSc in Electronics and Microelectronics Systems** | 🎓 **Biomedical Engineer**  
-💡 Specialized in Biomedical Instrumentation and Integrated Circuit Design
+🎓 Specialized in Biomedical Instrumentation and Integrated Circuit Design
 
 ---
 ## 🧠 About Me
