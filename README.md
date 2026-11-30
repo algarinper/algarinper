@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Antonio Algarín Pérez
+# 👋 Hi, I'm Antonio Algarin
 
 🎓 **PhD in Electronic Technology** at the University of Seville  
 🎓 Specialized in Biomedical Instrumentation and Integrated Circuit Design
@@ -14,19 +14,6 @@ My work is based across two institutions:
 - 🏫 **School of Computer Engineering (ETSII), University of Seville**
 
 I’m passionate about designing electronic circuits and systems for biomedical sensing, stimulation, and monitoring—particularly using technologies like microelectrode arrays (MEAs) and custom integrated circuits (ASICs) for in-vitro applications.
-
----
-
-## 🧰 Tools & Technologies
-
-![Cadence Virtuoso](https://img.shields.io/badge/Cadence%20Virtuoso-CC0000?style=for-the-badge&logo=cadence&logoColor=white)
-![Verilog](https://img.shields.io/badge/Verilog-FF6600?style=for-the-badge&logo=verilog&logoColor=white)
-![ModelSim](https://img.shields.io/badge/ModelSim-1E90FF?style=for-the-badge&logo=mentor&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
-![LTspice](https://img.shields.io/badge/LTspice-003366?style=for-the-badge&logo=analogdevices&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-
 
 ---
 
