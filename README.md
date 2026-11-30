@@ -24,10 +24,8 @@ I’m passionate about designing electronic circuits and systems for biomedical 
 ![ModelSim](https://img.shields.io/badge/ModelSim-1E90FF?style=for-the-badge&logo=mentor&logoColor=white)
 ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
 ![LTspice](https://img.shields.io/badge/LTspice-003366?style=for-the-badge&logo=analogdevices&logoColor=white)
-![Altium Designer](https://img.shields.io/badge/Altium%20Designer-A5915F?style=for-the-badge&logo=altium-designer&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 
 ---
