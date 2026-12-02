@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Antonio Algarin
 
 🎓 **PhD in Electronic Technology** at the University of Seville  
-🎓 Specialized in Biomedical Instrumentation and Integrated Circuit Design
+🎓 Biomedical Instrumentation and Integrated Circuit Design
 
 ---
 ## 🧠 About Me
